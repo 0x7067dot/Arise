@@ -6,6 +6,55 @@ A to-do app inspired by *Solo Leveling*. Every task is a **quest**. Clearing a q
 - **Backend:** Node.js, Express 5, Mongoose
 - **Database:** MongoDB Atlas (hosted)
 
+![Arise status screen showing a level 12 D-Rank Hunter](docs/screenshots/home.jpg)
+
+---
+
+## Screenshots
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="docs/screenshots/menu.jpg" alt="System menu open from the top-left button">
+      <p align="center"><b>System menu</b>: the ☰ button opens Add a Task, History and Roadmap</p>
+    </td>
+    <td width="50%">
+      <img src="docs/screenshots/quests.jpg" alt="Add a Task page with the special quest form and daily quest board">
+      <p align="center"><b>Add a Task</b>: create special quests and clear daily ones</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="docs/screenshots/level-up.jpg" alt="Level up notification from level 12 to 13">
+      <p align="center"><b>Level up</b>: the System's notification when you reach a new level</p>
+    </td>
+    <td width="50%">
+      <img src="docs/screenshots/history.jpg" alt="History page with stats, XP-per-day chart and quest log">
+      <p align="center"><b>History</b>: stats, XP per day and a log of every cleared quest</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="docs/screenshots/roadmap.jpg" alt="Roadmap page showing the rank ladder from E to National Level">
+      <p align="center"><b>Roadmap</b>: the climb from E-Rank to National Level</p>
+    </td>
+    <td width="50%">
+      <img src="docs/screenshots/admin.jpg" alt="Admin board listing daily quests with editable XP rewards">
+      <p align="center"><b>Admin Board</b>: set daily quests and their XP rewards</p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="docs/screenshots/mobile-home.jpg" alt="Status screen on mobile" width="230">
+  &nbsp;&nbsp;
+  <img src="docs/screenshots/mobile-menu.jpg" alt="System menu on mobile" width="230">
+  <br>
+  <b>Mobile</b>: the layout adapts to small screens
+</p>
+
+> The screenshots use demo data.
+
 ---
 
 ## Features
